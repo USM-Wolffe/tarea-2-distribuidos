@@ -1,0 +1,15 @@
+{
+  "mesas": [
+    {"table_id": "mesa-01", "capacity": 4, "Status": "Disponible", "tipo": ["fumadores"]},
+    {"table_id": "mesa-02", "capacity": 8, "Status": "Disponible", "tipo": ["no fumadores"]},
+    {"table_id": "mesa-03", "capacity": 4, "Status": "Disponible", "tipo": ["aire libre"]},
+    {"table_id": "mesa-04", "capacity": 12, "Status": "Disponible", "tipo": ["interior"]},
+    {"table_id": "mesa-05", "capacity": 6, "Status": "Disponible", "tipo": ["fumadores"]},
+    {"table_id": "mesa-06", "capacity": 10, "Status": "Disponible", "tipo": ["aire libre"]},
+    {"table_id": "mesa-07", "capacity": 4, "Status": "Disponible", "tipo": ["interior"]},
+    {"table_id": "mesa-08", "capacity": 8, "Status": "Disponible", "tipo": ["fumadores"]},
+    {"table_id": "mesa-09", "capacity": 2, "Status": "Disponible", "tipo": ["no fumadores"]},
+    {"table_id": "mesa-10", "capacity": 12, "Status": "Disponible", "tipo": ["interior"]}
+  ],
+  "reservas": []
+}

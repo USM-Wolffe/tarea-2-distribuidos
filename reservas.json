@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Ian Cooper",
+    "phone": "+56978985023",
+    "party_size": 4,
+    "preferences": "fumadores"
+  },
+  {
+    "name": "Cristobal Alvarez",
+    "phone": "+56970982735",
+    "party_size": 10,
+    "preferences": "aire libre"
+  },
+  {
+    "name": "Jorge Alvarado",
+    "phone": "+56970921685",
+    "party_size": 2,
+    "preferences": "interior"
+  }
+]

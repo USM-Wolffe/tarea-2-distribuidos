@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package reserva;
+
+// Ajusta el module path a tu repo:
+option go_package = "tarea2sd/proto/reserva;reserva";
+
+service ReservaService {
+  // Si tu equipo prefiere enviar 1 x 1, después lo cambiamos a ReserveOne
+  rpc ReserveBatch (Reservations) returns (Ack);
+}
+
+message Reservations {
+  repeated Reservation items = 1;
+}
+
+message Reservation {
+  string name = 1;
+  string phone = 2;
+  int32 party_size = 3;
+  string preferences = 4; // "interior"|"exterior"|"fumadores"|"no fumadores"|"aire libre"
+}
+
+message Ack {
+  bool received = 1;
+  string message = 2;
+}

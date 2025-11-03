@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package cliente;
+
+// Ajusta el module path a tu repo:
+// go_package marca el import para Go: tarea2sd/proto/cliente
+option go_package = "tarea2sd/proto/cliente;cliente";
+
+service ClientUpdates {
+  rpc NotifyUpdate (Update) returns (Ack);
+}
+
+message Update {
+  string name = 1;
+  int32 party_size = 2;
+  string requested_zone = 3;   // del JSON original
+  string status = 4;           // "exitosa" | "fallida"
+  string reason = 5;           // si fallida
+  string table_id = 6;         // si exitosa
+  int32 table_capacity = 7;    // si exitosa
+  string table_zone = 8;       // zona asignada
+  bool with_modifications = 9; // true si cambió de zona
+}
+
+message Ack {
+  bool received = 1;
+  string message = 2;
+}
